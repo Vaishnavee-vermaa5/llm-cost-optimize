@@ -1,0 +1,186 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f8fafc;
+  color: #172033;
+}
+
+.app {
+  min-height: 100vh;
+}
+
+.navbar {
+  height: 75px;
+  padding: 0 8%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: white;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.navbar h2 {
+  font-size: 23px;
+  color: #4338ca;
+}
+
+button {
+  border: none;
+  background: #4f46e5;
+  color: white;
+  padding: 13px 22px;
+  border-radius: 8px;
+  font-size: 15px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: #3730a3;
+  transform: translateY(-2px);
+}
+
+.hero {
+  text-align: center;
+  padding: 90px 20px 70px;
+  background: linear-gradient(135deg, #eef2ff, #f8fafc);
+}
+
+.hero h1 {
+  font-size: 48px;
+  line-height: 1.2;
+  margin-bottom: 22px;
+}
+
+.hero p {
+  font-size: 17px;
+  color: #64748b;
+  margin-bottom: 30px;
+  line-height: 1.7;
+}
+
+.workload {
+  max-width: 700px;
+  margin: 50px auto;
+  padding: 35px;
+  background: white;
+  border-radius: 16px;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.06);
+}
+
+.workload h2 {
+  font-size: 25px;
+  margin-bottom: 28px;
+}
+
+.workload form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.workload label {
+  font-weight: 600;
+  font-size: 14px;
+  margin-top: 8px;
+}
+
+.workload input,
+.workload select {
+  width: 100%;
+  padding: 13px;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  font-size: 15px;
+  outline: none;
+}
+
+.workload input:focus,
+.workload select:focus {
+  border-color: #4f46e5;
+}
+
+.workload button {
+  margin-top: 15px;
+}
+
+@media (max-width: 600px) {
+  .navbar {
+    padding: 0 5%;
+  }
+
+  .navbar h2 {
+    font-size: 18px;
+  }
+
+  .hero {
+    padding: 65px 18px;
+  }
+
+  .hero h1 {
+    font-size: 34px;
+  }
+
+  .workload {
+    margin: 25px 15px;
+    padding: 22px;
+  }
+}
+
+
+
+.result-card {
+  margin-top: 30px;
+  padding: 25px;
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.06);
+}
+
+.result-card h3{
+  color: #15803d;
+  margin-bottom: 15px;
+}
+.result-card p{
+  color: #64748b;
+ margin-bottom: 15px;
+}
+.result-card pre{
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  background: #f8fafc;
+  padding: 15px;
+  border-radius: 8px;
+  color: #334155;
+}
+
+@media (max-width:768px) {
+  .container {
+    width: 92%;
+    padding: 15px;
+  }
+  .hero h1{
+    font-size: 32px;
+  }
+  form{
+    width: 100%;
+  }
+  input,
+  select,
+  textarea,
+  button{
+    width: 100%;
+    box-sizing: border-box;
+  }
+
+  .result-card {
+    padding: 16px;
+  }
+  
+}
