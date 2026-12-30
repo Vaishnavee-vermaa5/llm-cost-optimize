@@ -53,7 +53,8 @@ function App() {
     setLoading(true);
  
        try {
-     const response = await fetch("http://localhost:5000/api/intake", 
+     const response = await fetch("https://llm-cost-optimize-api.onrender.com/api/intake", 
+     
        {
       method: "POST",
       headers: {
