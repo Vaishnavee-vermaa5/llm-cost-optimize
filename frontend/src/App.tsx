@@ -77,6 +77,16 @@ function App() {
       setAnalysisResult(result);
       console.log("Backend Response:", result);
 
+     // Reset form after successful submission
+        setProvider("");
+        setMonthlyRequests("");
+       setInputTokens("");
+       setOutputTokens("");
+        setMonthlyCost("");
+         setUseCase("");
+         setworkloadDescription("");
+        setCurrentModel("");
+        
     } catch (err) {
       setError(
         err instanceof Error
