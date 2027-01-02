@@ -1,5 +1,15 @@
 import { useState } from 'react'
 import './App.css'
+
+import {
+  BarChart,
+  Bar,
+  XAxis,
+  YAxis,
+  CartesianGrid,
+  Tooltip,
+  ResponsiveContainer
+} from "recharts";
   
 type ModelComparison = {
   model: string;
@@ -76,6 +86,8 @@ function App() {
       
       setAnalysisResult(result);
       console.log("Backend Response:", result);
+      console.log("Model Comparison Data:", result.modelComparison);
+
 
      // Reset form after successful submission
         setProvider("");
@@ -246,6 +258,40 @@ function App() {
         </tbody>
       </table>
     </div>
+
+    <h3  style={{ marginTop: "60px" }}>
+      Monthly Cost Comparison Chart</h3>
+
+<div style={{ width: "100%", height: 320 }}>
+  <ResponsiveContainer width="100%" height="100%">
+    <BarChart data={analysisResult.modelComparison ?? []}>
+      <CartesianGrid strokeDasharray="3 3" />
+      <XAxis dataKey="model" />
+      <YAxis />
+      <Tooltip formatter={(value) => `$${Number(value).toFixed(2)}`} />
+      <Bar dataKey="monthlyCost" fill="#4f46e5" />
+    </BarChart>
+  </ResponsiveContainer>
+</div>
+{/*  */}
+<h3 style={{ marginTop: "60px" }}>
+  Monthly Savings Comparison Chart
+</h3>
+
+<div style={{ width: "100%", height: 320 }}>
+  <ResponsiveContainer width="100%" height="100%">
+    <BarChart data={analysisResult.modelComparison ?? []}>
+      <CartesianGrid strokeDasharray="3 3" />
+      <XAxis dataKey="model" />
+      <YAxis />
+      <Tooltip formatter={(value) => `$${Number(value).toFixed(2)}`} />
+      <Bar dataKey="savings" fill="#16a34a" />
+    </BarChart>
+  </ResponsiveContainer>
+</div>
+
+
+{/*  */}
   </div>
 )}
 
